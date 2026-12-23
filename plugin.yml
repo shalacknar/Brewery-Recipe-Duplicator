@@ -1,0 +1,10 @@
+name: BreweryRecipeDuplicator
+version: 1.0.0
+main: com.example.breweryduplicator.RecipeDuplicatorPlugin
+api-version: '1.21'
+depend:
+  - BreweryX
+commands:
+  recipedup:
+    description: Reload BreweryRecipeDuplicator config
+    permission: breweryduplicator.admin

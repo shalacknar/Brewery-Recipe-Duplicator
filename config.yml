@@ -1,0 +1,20 @@
+# Number of emeralds required alongside 1 Paper and 1 Perfect Brew
+emerald-cost: 5
+
+# Minimum brew quality required (10 = maximum/perfect quality in BreweryX)
+min-quality: 10
+
+# Permission node format used by BreweryRecipes addon
+# %recipe% will be replaced with the lowercase recipe name/ID
+permission-format: "breweryrecipes.recipe.%recipe%"
+
+# Command executed by console to give the physical recipe item
+# %player% = crafter's name, %recipe% = recipe ID
+give-command: "brewery recipes give %player% %recipe%"
+
+# Preview item shown in the crafting table output slot before clicking
+preview-item:
+  name: "<gold>Duplicate Recipe: <yellow>%recipe%</yellow></gold>"
+  lore:
+    - "<gray>Click to craft a physical copy</gray>"
+    - "<gray>Cost: <green>%cost% Emeralds</green> + <aqua>1 Paper</aqua> + <light_purple>Perfect Brew</light_purple></gray>"
